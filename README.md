@@ -48,7 +48,7 @@ npx skills add PaoloProdossimoLopes/easy-analytics-swift-package --skill easy-an
 
 ## Usage
 
-Add `PostHogProjectToken` to your app’s `Info.plist`. Set `PostHogHost` too if your project doesn’t use the SDK’s default host. Create `EasyPostHogAnalytics` once at app startup, because it configures `PostHogSDK.shared`.
+Add `PostHogProjectToken` to your app’s `Info.plist`. Set `PostHogHost` too if your project doesn’t use the SDK’s default host. Create `EasyPostHogAnalytics` once at app startup, because it configures `PostHogSDK.shared`. It turns off PostHog’s automatic lifecycle and screen view events, so track the ones you need.
 
 ```swift
 import EasyPostHogAnalytics

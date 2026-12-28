@@ -18,6 +18,9 @@ public struct EasyPostHogAnalytics: Analytics {
     /// are turned off. When the token is missing or empty, the SDK is left as it
     /// is, so events are only sent if the app configures PostHog itself.
     ///
+    /// If the shared SDK is already set up, it keeps its existing configuration
+    /// and ignores these settings.
+    ///
     /// - Parameter bundle: The bundle that holds the PostHog settings.
     public init(bundle: Bundle) {
         let info = bundle.infoDictionary

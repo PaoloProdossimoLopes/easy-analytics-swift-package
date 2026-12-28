@@ -49,7 +49,8 @@ Parameters are strings. Pass `[:]` when an event has none.
 
 Add `PostHogProjectToken` to the app's `Info.plist`, plus `PostHogHost` if the
 project does not use the SDK's default host. Create the adapter once at the app
-entry point, because the initializer configures `PostHogSDK.shared`.
+entry point, because the initializer configures `PostHogSDK.shared`. It turns off
+PostHog's automatic lifecycle and screen view events, so track the ones you need.
 
 ```swift
 import Checkout
@@ -67,6 +68,12 @@ SDK as configured. If nothing configures the SDK, events are not sent.
 
 Test features with a double and do not send test data to a live project. This
 example uses [EasyMock](https://github.com/PaoloProdossimoLopes/easy-mock-swift-package).
+Add it to the package dependencies and link
+`.product(name: "EasyMock", package: "easy-mock-swift-package")` to the test target.
+
+```swift
+.package(url: "https://github.com/PaoloProdossimoLopes/easy-mock-swift-package.git", from: "0.2.0")
+```
 
 ```swift
 import Checkout
