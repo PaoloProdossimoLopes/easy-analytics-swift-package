@@ -1,0 +1,36 @@
+{
+  "configurations": [
+    {
+      "id": "93E1CC74-34FC-494A-AC5C-CAF655DBEAA8",
+      "name": "Test Scheme Action",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "codeCoverage": {
+      "targets": [
+        {
+          "containerPath": "container:",
+          "identifier": "EasyAnalytics",
+          "name": "EasyAnalytics"
+        },
+        {
+          "containerPath": "container:",
+          "identifier": "EasyPostHogAnalytics",
+          "name": "EasyPostHogAnalytics"
+        }
+      ]
+    },
+    "testExecutionOrdering": "random"
+  },
+  "testTargets": [
+    {
+      "target": {
+        "containerPath": "container:",
+        "identifier": "EasyPostHogAnalyticsTests",
+        "name": "EasyPostHogAnalyticsTests"
+      }
+    }
+  ],
+  "version": 1
+}
